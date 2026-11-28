@@ -1,18 +1,18 @@
 {
   "metadata": {
     "version": "2.0",
-    "generated": "2026-11-21T22:04:58.543Z",
+    "generated": "2026-11-28T23:05:17.832Z",
     "dataSource": "Brisbane City Council Open Data",
-    "processingTime": 2927.543012057,
-    "suburbCount": 126,
-    "totalProperties": 492977
+    "processingTime": 2923.966675501,
+    "suburbCount": 125,
+    "totalProperties": 491449
   },
   "suburbs": [
     {
       "suburb": "ACACIA RIDGE",
       "stats": {
-        "totalProperties": 3800,
-        "lastUpdated": "2026-11-21T22:04:58.499Z",
+        "totalProperties": 3801,
+        "lastUpdated": "2026-11-28T23:05:17.787Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -21,7 +21,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 2949,
+            "count": 2950,
             "percentage": 77.6
           },
           {
@@ -35,7 +35,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2949,
+            "count": 2950,
             "percentage": 77.6
           },
           {
@@ -70,7 +70,7 @@
       "suburb": "ALBION",
       "stats": {
         "totalProperties": 2271,
-        "lastUpdated": "2026-11-21T22:04:58.532Z",
+        "lastUpdated": "2026-11-28T23:05:17.816Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -128,7 +128,7 @@
       "suburb": "ALDERLEY",
       "stats": {
         "totalProperties": 3152,
-        "lastUpdated": "2026-11-21T22:04:58.521Z",
+        "lastUpdated": "2026-11-28T23:05:17.801Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -186,7 +186,7 @@
       "suburb": "ALGESTER",
       "stats": {
         "totalProperties": 3535,
-        "lastUpdated": "2026-11-21T22:04:58.515Z",
+        "lastUpdated": "2026-11-28T23:05:17.792Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -247,7 +247,7 @@
       "suburb": "ANNERLEY",
       "stats": {
         "totalProperties": 5296,
-        "lastUpdated": "2026-11-21T22:04:58.478Z",
+        "lastUpdated": "2026-11-28T23:05:17.757Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -314,8 +314,8 @@
     {
       "suburb": "ASCOT",
       "stats": {
-        "totalProperties": 3360,
-        "lastUpdated": "2026-11-21T22:04:58.517Z",
+        "totalProperties": 3397,
+        "lastUpdated": "2026-11-28T23:05:17.795Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -324,7 +324,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 3360,
+            "count": 3397,
             "percentage": 100
           }
         ]
@@ -333,17 +333,17 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 3054,
-            "percentage": 90.9
+            "count": 3091,
+            "percentage": 91
           },
           {
             "zone": "ZONE 2",
             "count": 306,
-            "percentage": 9.1
+            "percentage": 9
           }
         ],
         "primaryZone": "ZONE 1",
-        "zoneUniformity": 90.9
+        "zoneUniformity": 91
       },
       "dataQuality": {
         "level": "medium",
@@ -359,14 +359,14 @@
         "source": "estimated",
         "confidence": 0.5,
         "pattern": "ZONE_1_DEFAULT",
-        "notes": "Mixed zones - using dominant ZONE 1 pattern (90.9%)"
+        "notes": "Mixed zones - using dominant ZONE 1 pattern (91%)"
       }
     },
     {
       "suburb": "ASHGROVE",
       "stats": {
         "totalProperties": 5345,
-        "lastUpdated": "2026-11-21T22:04:58.477Z",
+        "lastUpdated": "2026-11-28T23:05:17.756Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -424,7 +424,7 @@
       "suburb": "ASPLEY",
       "stats": {
         "totalProperties": 5025,
-        "lastUpdated": "2026-11-21T22:04:58.481Z",
+        "lastUpdated": "2026-11-28T23:05:17.762Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -497,7 +497,7 @@
       "suburb": "AUCHENFLOWER",
       "stats": {
         "totalProperties": 3246,
-        "lastUpdated": "2026-11-21T22:04:58.518Z",
+        "lastUpdated": "2026-11-28T23:05:17.797Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -539,7 +539,7 @@
       "suburb": "BALD HILLS",
       "stats": {
         "totalProperties": 2798,
-        "lastUpdated": "2026-11-21T22:04:58.527Z",
+        "lastUpdated": "2026-11-28T23:05:17.810Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -590,7 +590,7 @@
       "suburb": "BALMORAL",
       "stats": {
         "totalProperties": 1824,
-        "lastUpdated": "2026-11-21T22:04:58.537Z",
+        "lastUpdated": "2026-11-28T23:05:17.823Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -640,8 +640,8 @@
     {
       "suburb": "BANYO",
       "stats": {
-        "totalProperties": 2848,
-        "lastUpdated": "2026-11-21T22:04:58.525Z",
+        "totalProperties": 2849,
+        "lastUpdated": "2026-11-28T23:05:17.806Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -650,7 +650,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 2848,
+            "count": 2849,
             "percentage": 100
           }
         ]
@@ -664,7 +664,7 @@
           },
           {
             "zone": "ZONE 1",
-            "count": 1273,
+            "count": 1274,
             "percentage": 44.7
           }
         ],
@@ -692,7 +692,7 @@
       "suburb": "BARDON",
       "stats": {
         "totalProperties": 3870,
-        "lastUpdated": "2026-11-21T22:04:58.496Z",
+        "lastUpdated": "2026-11-28T23:05:17.782Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -749,8 +749,8 @@
     {
       "suburb": "BELLBOWRIE",
       "stats": {
-        "totalProperties": 2026,
-        "lastUpdated": "2026-11-21T22:04:58.534Z",
+        "totalProperties": 2027,
+        "lastUpdated": "2026-11-28T23:05:17.820Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -759,7 +759,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 2026,
+            "count": 2027,
             "percentage": 100
           }
         ]
@@ -768,7 +768,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2026,
+            "count": 2027,
             "percentage": 100
           }
         ],
@@ -791,8 +791,8 @@
     {
       "suburb": "BOONDALL",
       "stats": {
-        "totalProperties": 3946,
-        "lastUpdated": "2026-11-21T22:04:58.494Z",
+        "totalProperties": 3945,
+        "lastUpdated": "2026-11-28T23:05:17.780Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -801,7 +801,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 3901,
+            "count": 3900,
             "percentage": 98.9
           },
           {
@@ -820,7 +820,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 3942,
+            "count": 3941,
             "percentage": 99.9
           },
           {
@@ -853,7 +853,7 @@
       "suburb": "BOWEN HILLS",
       "stats": {
         "totalProperties": 3470,
-        "lastUpdated": "2026-11-21T22:04:58.515Z",
+        "lastUpdated": "2026-11-28T23:05:17.793Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -904,7 +904,7 @@
       "suburb": "BRACKEN RIDGE",
       "stats": {
         "totalProperties": 6681,
-        "lastUpdated": "2026-11-21T22:04:58.462Z",
+        "lastUpdated": "2026-11-28T23:05:17.718Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -954,8 +954,8 @@
     {
       "suburb": "BRIDGEMAN DOWNS",
       "stats": {
-        "totalProperties": 4518,
-        "lastUpdated": "2026-11-21T22:04:58.487Z",
+        "totalProperties": 4517,
+        "lastUpdated": "2026-11-28T23:05:17.770Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -964,7 +964,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4481,
+            "count": 4480,
             "percentage": 99.2
           },
           {
@@ -978,7 +978,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 4518,
+            "count": 4517,
             "percentage": 100
           }
         ],
@@ -1001,8 +1001,8 @@
     {
       "suburb": "BRIGHTON",
       "stats": {
-        "totalProperties": 4005,
-        "lastUpdated": "2026-11-21T22:04:58.493Z",
+        "totalProperties": 4006,
+        "lastUpdated": "2026-11-28T23:05:17.778Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1011,7 +1011,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4005,
+            "count": 4006,
             "percentage": 100
           }
         ]
@@ -1020,7 +1020,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 4005,
+            "count": 4006,
             "percentage": 100
           }
         ],
@@ -1044,7 +1044,7 @@
       "suburb": "BULIMBA",
       "stats": {
         "totalProperties": 3618,
-        "lastUpdated": "2026-11-21T22:04:58.513Z",
+        "lastUpdated": "2026-11-28T23:05:17.791Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1095,7 +1095,7 @@
       "suburb": "CALAMVALE",
       "stats": {
         "totalProperties": 6856,
-        "lastUpdated": "2026-11-21T22:04:58.459Z",
+        "lastUpdated": "2026-11-28T23:05:17.715Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1150,8 +1150,8 @@
     {
       "suburb": "CAMP HILL",
       "stats": {
-        "totalProperties": 4956,
-        "lastUpdated": "2026-11-21T22:04:58.483Z",
+        "totalProperties": 4957,
+        "lastUpdated": "2026-11-28T23:05:17.765Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1160,7 +1160,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 2760,
+            "count": 2761,
             "percentage": 55.7
           },
           {
@@ -1174,7 +1174,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 3067,
+            "count": 3068,
             "percentage": 61.9
           },
           {
@@ -1208,8 +1208,8 @@
     {
       "suburb": "CANNON HILL",
       "stats": {
-        "totalProperties": 2985,
-        "lastUpdated": "2026-11-21T22:04:58.523Z",
+        "totalProperties": 2986,
+        "lastUpdated": "2026-11-28T23:05:17.803Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1218,7 +1218,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 2985,
+            "count": 2986,
             "percentage": 100
           }
         ]
@@ -1227,7 +1227,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2985,
+            "count": 2986,
             "percentage": 100
           }
         ],
@@ -1250,8 +1250,8 @@
     {
       "suburb": "CARINA",
       "stats": {
-        "totalProperties": 5529,
-        "lastUpdated": "2026-11-21T22:04:58.476Z",
+        "totalProperties": 5530,
+        "lastUpdated": "2026-11-28T23:05:17.755Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1260,7 +1260,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 5438,
+            "count": 5439,
             "percentage": 98.4
           },
           {
@@ -1274,7 +1274,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 5529,
+            "count": 5530,
             "percentage": 100
           }
         ],
@@ -1298,7 +1298,7 @@
       "suburb": "CARINA HEIGHTS",
       "stats": {
         "totalProperties": 3322,
-        "lastUpdated": "2026-11-21T22:04:58.517Z",
+        "lastUpdated": "2026-11-28T23:05:17.796Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1340,7 +1340,7 @@
       "suburb": "CARINDALE",
       "stats": {
         "totalProperties": 5829,
-        "lastUpdated": "2026-11-21T22:04:58.470Z",
+        "lastUpdated": "2026-11-28T23:05:17.730Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1391,7 +1391,7 @@
       "suburb": "CARSELDINE",
       "stats": {
         "totalProperties": 4231,
-        "lastUpdated": "2026-11-21T22:04:58.489Z",
+        "lastUpdated": "2026-11-28T23:05:17.772Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1433,7 +1433,7 @@
       "suburb": "CHAPEL HILL",
       "stats": {
         "totalProperties": 3857,
-        "lastUpdated": "2026-11-21T22:04:58.497Z",
+        "lastUpdated": "2026-11-28T23:05:17.783Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1475,7 +1475,7 @@
       "suburb": "CHERMSIDE",
       "stats": {
         "totalProperties": 6399,
-        "lastUpdated": "2026-11-21T22:04:58.467Z",
+        "lastUpdated": "2026-11-28T23:05:17.726Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1525,22 +1525,22 @@
     {
       "suburb": "CHERMSIDE WEST",
       "stats": {
-        "totalProperties": 2656,
-        "lastUpdated": "2026-11-21T22:04:58.528Z",
+        "totalProperties": 2657,
+        "lastUpdated": "2026-11-28T23:05:17.811Z",
         "dataCompleteness": 100
       },
       "collection": {
         "primaryDay": "TUESDAY",
-        "dayUniformity": 55.5,
+        "dayUniformity": 55.4,
         "schedule": [
           {
             "day": "TUESDAY",
             "count": 1473,
-            "percentage": 55.5
+            "percentage": 55.4
           },
           {
             "day": "MONDAY",
-            "count": 1131,
+            "count": 1132,
             "percentage": 42.6
           },
           {
@@ -1554,7 +1554,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2061,
+            "count": 2062,
             "percentage": 77.6
           },
           {
@@ -1570,7 +1570,7 @@
         "level": "low",
         "confidence": 0.39,
         "warnings": [
-          "Multiple collection days detected (55.5% on TUESDAY)",
+          "Multiple collection days detected (55.4% on TUESDAY)",
           "Mixed zones with low uniformity (2 zones, 77.6% in primary)"
         ],
         "flags": [
@@ -1589,7 +1589,7 @@
       "suburb": "CLAYFIELD",
       "stats": {
         "totalProperties": 5736,
-        "lastUpdated": "2026-11-21T22:04:58.473Z",
+        "lastUpdated": "2026-11-28T23:05:17.735Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1639,8 +1639,8 @@
     {
       "suburb": "COOPERS PLAINS",
       "stats": {
-        "totalProperties": 2992,
-        "lastUpdated": "2026-11-21T22:04:58.522Z",
+        "totalProperties": 2995,
+        "lastUpdated": "2026-11-28T23:05:17.803Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1649,7 +1649,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 2992,
+            "count": 2995,
             "percentage": 100
           }
         ]
@@ -1659,16 +1659,16 @@
           {
             "zone": "ZONE 1",
             "count": 2441,
-            "percentage": 81.6
+            "percentage": 81.5
           },
           {
             "zone": "ZONE 2",
-            "count": 551,
-            "percentage": 18.4
+            "count": 554,
+            "percentage": 18.5
           }
         ],
         "primaryZone": "ZONE 1",
-        "zoneUniformity": 81.6
+        "zoneUniformity": 81.5
       },
       "dataQuality": {
         "level": "medium",
@@ -1684,14 +1684,14 @@
         "source": "estimated",
         "confidence": 0.5,
         "pattern": "ZONE_1_DEFAULT",
-        "notes": "Mixed zones - using dominant ZONE 1 pattern (81.6%)"
+        "notes": "Mixed zones - using dominant ZONE 1 pattern (81.5%)"
       }
     },
     {
       "suburb": "COORPAROO",
       "stats": {
         "totalProperties": 8941,
-        "lastUpdated": "2026-11-21T22:04:58.451Z",
+        "lastUpdated": "2026-11-28T23:05:17.704Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1754,7 +1754,7 @@
       "suburb": "CORINDA",
       "stats": {
         "totalProperties": 2217,
-        "lastUpdated": "2026-11-21T22:04:58.533Z",
+        "lastUpdated": "2026-11-28T23:05:17.818Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1800,8 +1800,8 @@
     {
       "suburb": "DARRA",
       "stats": {
-        "totalProperties": 2133,
-        "lastUpdated": "2026-11-21T22:04:58.534Z",
+        "totalProperties": 2132,
+        "lastUpdated": "2026-11-28T23:05:17.819Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1810,7 +1810,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 2133,
+            "count": 2132,
             "percentage": 100
           }
         ]
@@ -1819,7 +1819,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 1917,
+            "count": 1916,
             "percentage": 89.9
           },
           {
@@ -1849,67 +1849,25 @@
       }
     },
     {
-      "suburb": "DEAGON",
-      "stats": {
-        "totalProperties": 1731,
-        "lastUpdated": "2026-11-21T22:04:58.538Z",
-        "dataCompleteness": 100
-      },
-      "collection": {
-        "primaryDay": "FRIDAY",
-        "dayUniformity": 100,
-        "schedule": [
-          {
-            "day": "FRIDAY",
-            "count": 1731,
-            "percentage": 100
-          }
-        ]
-      },
-      "zones": {
-        "distribution": [
-          {
-            "zone": "ZONE 1",
-            "count": 1731,
-            "percentage": 100
-          }
-        ],
-        "primaryZone": "ZONE 1",
-        "zoneUniformity": 100
-      },
-      "dataQuality": {
-        "level": "high",
-        "confidence": 0.95,
-        "warnings": [],
-        "flags": []
-      },
-      "binPattern": {
-        "source": "estimated",
-        "confidence": 0.6,
-        "pattern": "ZONE_1_DEFAULT",
-        "notes": "Estimated based on ZONE 1 pattern"
-      }
-    },
-    {
       "suburb": "DOOLANDELLA",
       "stats": {
-        "totalProperties": 2885,
-        "lastUpdated": "2026-11-21T22:04:58.524Z",
+        "totalProperties": 2905,
+        "lastUpdated": "2026-11-28T23:05:17.805Z",
         "dataCompleteness": 100
       },
       "collection": {
         "primaryDay": "TUESDAY",
-        "dayUniformity": 75.9,
+        "dayUniformity": 76,
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 2189,
-            "percentage": 75.9
+            "count": 2209,
+            "percentage": 76
           },
           {
             "day": "THURSDAY",
             "count": 696,
-            "percentage": 24.1
+            "percentage": 24
           }
         ]
       },
@@ -1917,7 +1875,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2885,
+            "count": 2905,
             "percentage": 100
           }
         ],
@@ -1928,7 +1886,7 @@
         "level": "low",
         "confidence": 0.5,
         "warnings": [
-          "Multiple collection days detected (75.9% on TUESDAY)"
+          "Multiple collection days detected (76% on TUESDAY)"
         ],
         "flags": [
           "MULTIPLE_DAYS"
@@ -1944,8 +1902,8 @@
     {
       "suburb": "DURACK",
       "stats": {
-        "totalProperties": 2294,
-        "lastUpdated": "2026-11-21T22:04:58.531Z",
+        "totalProperties": 2296,
+        "lastUpdated": "2026-11-28T23:05:17.815Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1954,7 +1912,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 2008,
+            "count": 2010,
             "percentage": 87.5
           },
           {
@@ -1973,7 +1931,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2008,
+            "count": 2010,
             "percentage": 87.5
           },
           {
@@ -2008,7 +1966,7 @@
       "suburb": "EAST BRISBANE",
       "stats": {
         "totalProperties": 3238,
-        "lastUpdated": "2026-11-21T22:04:58.519Z",
+        "lastUpdated": "2026-11-28T23:05:17.798Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2055,7 +2013,7 @@
       "suburb": "EIGHT MILE PLAINS",
       "stats": {
         "totalProperties": 5801,
-        "lastUpdated": "2026-11-21T22:04:58.472Z",
+        "lastUpdated": "2026-11-28T23:05:17.733Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2097,7 +2055,7 @@
       "suburb": "ENOGGERA",
       "stats": {
         "totalProperties": 2193,
-        "lastUpdated": "2026-11-21T22:04:58.533Z",
+        "lastUpdated": "2026-11-28T23:05:17.818Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2155,7 +2113,7 @@
       "suburb": "EVERTON PARK",
       "stats": {
         "totalProperties": 4980,
-        "lastUpdated": "2026-11-21T22:04:58.483Z",
+        "lastUpdated": "2026-11-28T23:05:17.764Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2213,7 +2171,7 @@
       "suburb": "FERNY GROVE",
       "stats": {
         "totalProperties": 2291,
-        "lastUpdated": "2026-11-21T22:04:58.531Z",
+        "lastUpdated": "2026-11-28T23:05:17.815Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2255,7 +2213,7 @@
       "suburb": "FITZGIBBON",
       "stats": {
         "totalProperties": 2496,
-        "lastUpdated": "2026-11-21T22:04:58.530Z",
+        "lastUpdated": "2026-11-28T23:05:17.813Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2306,7 +2264,7 @@
       "suburb": "FOREST LAKE",
       "stats": {
         "totalProperties": 8329,
-        "lastUpdated": "2026-11-21T22:04:58.455Z",
+        "lastUpdated": "2026-11-28T23:05:17.710Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2357,7 +2315,7 @@
       "suburb": "FORTITUDE VALLEY",
       "stats": {
         "totalProperties": 6577,
-        "lastUpdated": "2026-11-21T22:04:58.463Z",
+        "lastUpdated": "2026-11-28T23:05:17.720Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2407,8 +2365,8 @@
     {
       "suburb": "GEEBUNG",
       "stats": {
-        "totalProperties": 2602,
-        "lastUpdated": "2026-11-21T22:04:58.529Z",
+        "totalProperties": 2604,
+        "lastUpdated": "2026-11-28T23:05:17.812Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2417,7 +2375,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 2285,
+            "count": 2287,
             "percentage": 87.8
           },
           {
@@ -2436,7 +2394,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2285,
+            "count": 2287,
             "percentage": 87.8
           },
           {
@@ -2471,7 +2429,7 @@
       "suburb": "GORDON PARK",
       "stats": {
         "totalProperties": 2020,
-        "lastUpdated": "2026-11-21T22:04:58.535Z",
+        "lastUpdated": "2026-11-28T23:05:17.822Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2513,7 +2471,7 @@
       "suburb": "GRACEVILLE",
       "stats": {
         "totalProperties": 1828,
-        "lastUpdated": "2026-11-21T22:04:58.536Z",
+        "lastUpdated": "2026-11-28T23:05:17.823Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2564,7 +2522,7 @@
       "suburb": "GRANGE",
       "stats": {
         "totalProperties": 1732,
-        "lastUpdated": "2026-11-21T22:04:58.537Z",
+        "lastUpdated": "2026-11-28T23:05:17.825Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2619,8 +2577,8 @@
     {
       "suburb": "GREENSLOPES",
       "stats": {
-        "totalProperties": 3886,
-        "lastUpdated": "2026-11-21T22:04:58.495Z",
+        "totalProperties": 3889,
+        "lastUpdated": "2026-11-28T23:05:17.781Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2629,7 +2587,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 3886,
+            "count": 3889,
             "percentage": 100
           }
         ]
@@ -2638,7 +2596,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 3111,
+            "count": 3114,
             "percentage": 80.1
           },
           {
@@ -2670,8 +2628,8 @@
     {
       "suburb": "HAMILTON",
       "stats": {
-        "totalProperties": 5671,
-        "lastUpdated": "2026-11-21T22:04:58.474Z",
+        "totalProperties": 5670,
+        "lastUpdated": "2026-11-28T23:05:17.751Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2680,7 +2638,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 5671,
+            "count": 5670,
             "percentage": 100
           }
         ]
@@ -2689,7 +2647,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 5671,
+            "count": 5670,
             "percentage": 100
           }
         ],
@@ -2713,7 +2671,7 @@
       "suburb": "HAWTHORNE",
       "stats": {
         "totalProperties": 2282,
-        "lastUpdated": "2026-11-21T22:04:58.531Z",
+        "lastUpdated": "2026-11-28T23:05:17.816Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2755,7 +2713,7 @@
       "suburb": "HEATHWOOD",
       "stats": {
         "totalProperties": 1930,
-        "lastUpdated": "2026-11-21T22:04:58.536Z",
+        "lastUpdated": "2026-11-28T23:05:17.822Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2796,8 +2754,8 @@
     {
       "suburb": "HENDRA",
       "stats": {
-        "totalProperties": 2100,
-        "lastUpdated": "2026-11-21T22:04:58.534Z",
+        "totalProperties": 2101,
+        "lastUpdated": "2026-11-28T23:05:17.820Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2806,7 +2764,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 2100,
+            "count": 2101,
             "percentage": 100
           }
         ]
@@ -2815,23 +2773,23 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 1179,
-            "percentage": 56.1
+            "count": 1180,
+            "percentage": 56.2
           },
           {
             "zone": "ZONE 1",
             "count": 921,
-            "percentage": 43.9
+            "percentage": 43.8
           }
         ],
         "primaryZone": "ZONE 2",
-        "zoneUniformity": 56.1
+        "zoneUniformity": 56.2
       },
       "dataQuality": {
         "level": "medium",
         "confidence": 0.42,
         "warnings": [
-          "Mixed zones with low uniformity (2 zones, 56.1% in primary)"
+          "Mixed zones with low uniformity (2 zones, 56.2% in primary)"
         ],
         "flags": [
           "MIXED_ZONES_LOW_UNIFORMITY"
@@ -2841,14 +2799,14 @@
         "source": "estimated",
         "confidence": 0.3,
         "pattern": "MIXED",
-        "notes": "Multiple zones with no clear majority (ZONE 2: 56.1%, ZONE 1: 43.9%)"
+        "notes": "Multiple zones with no clear majority (ZONE 2: 56.2%, ZONE 1: 43.8%)"
       }
     },
     {
       "suburb": "HIGHGATE HILL",
       "stats": {
         "totalProperties": 2383,
-        "lastUpdated": "2026-11-21T22:04:58.530Z",
+        "lastUpdated": "2026-11-28T23:05:17.814Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2890,7 +2848,7 @@
       "suburb": "HOLLAND PARK",
       "stats": {
         "totalProperties": 3173,
-        "lastUpdated": "2026-11-21T22:04:58.520Z",
+        "lastUpdated": "2026-11-28T23:05:17.800Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2941,7 +2899,7 @@
       "suburb": "HOLLAND PARK WEST",
       "stats": {
         "totalProperties": 2824,
-        "lastUpdated": "2026-11-21T22:04:58.526Z",
+        "lastUpdated": "2026-11-28T23:05:17.808Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3002,7 +2960,7 @@
       "suburb": "INALA",
       "stats": {
         "totalProperties": 5066,
-        "lastUpdated": "2026-11-21T22:04:58.480Z",
+        "lastUpdated": "2026-11-28T23:05:17.761Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3059,8 +3017,8 @@
     {
       "suburb": "INDOOROOPILLY",
       "stats": {
-        "totalProperties": 6412,
-        "lastUpdated": "2026-11-21T22:04:58.466Z",
+        "totalProperties": 6421,
+        "lastUpdated": "2026-11-28T23:05:17.725Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3069,7 +3027,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 3699,
+            "count": 3708,
             "percentage": 57.7
           },
           {
@@ -3083,7 +3041,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 6412,
+            "count": 6421,
             "percentage": 100
           }
         ],
@@ -3111,7 +3069,7 @@
       "suburb": "JINDALEE",
       "stats": {
         "totalProperties": 2025,
-        "lastUpdated": "2026-11-21T22:04:58.535Z",
+        "lastUpdated": "2026-11-28T23:05:17.821Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3152,8 +3110,8 @@
     {
       "suburb": "KANGAROO POINT",
       "stats": {
-        "totalProperties": 5817,
-        "lastUpdated": "2026-11-21T22:04:58.471Z",
+        "totalProperties": 5816,
+        "lastUpdated": "2026-11-28T23:05:17.732Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3162,7 +3120,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 5817,
+            "count": 5816,
             "percentage": 100
           }
         ]
@@ -3171,7 +3129,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 5817,
+            "count": 5816,
             "percentage": 100
           }
         ],
@@ -3195,7 +3153,7 @@
       "suburb": "KEDRON",
       "stats": {
         "totalProperties": 4411,
-        "lastUpdated": "2026-11-21T22:04:58.488Z",
+        "lastUpdated": "2026-11-28T23:05:17.771Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3253,7 +3211,7 @@
       "suburb": "KELVIN GROVE",
       "stats": {
         "totalProperties": 3566,
-        "lastUpdated": "2026-11-21T22:04:58.514Z",
+        "lastUpdated": "2026-11-28T23:05:17.791Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3303,8 +3261,8 @@
     {
       "suburb": "KENMORE",
       "stats": {
-        "totalProperties": 4087,
-        "lastUpdated": "2026-11-21T22:04:58.491Z",
+        "totalProperties": 4088,
+        "lastUpdated": "2026-11-28T23:05:17.776Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3313,7 +3271,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 4087,
+            "count": 4088,
             "percentage": 100
           }
         ]
@@ -3327,7 +3285,7 @@
           },
           {
             "zone": "ZONE 2",
-            "count": 1466,
+            "count": 1467,
             "percentage": 35.9
           }
         ],
@@ -3354,8 +3312,8 @@
     {
       "suburb": "KEPERRA",
       "stats": {
-        "totalProperties": 2944,
-        "lastUpdated": "2026-11-21T22:04:58.523Z",
+        "totalProperties": 2958,
+        "lastUpdated": "2026-11-28T23:05:17.805Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3364,7 +3322,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 2944,
+            "count": 2958,
             "percentage": 100
           }
         ]
@@ -3373,7 +3331,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2944,
+            "count": 2958,
             "percentage": 100
           }
         ],
@@ -3397,7 +3355,7 @@
       "suburb": "KURABY",
       "stats": {
         "totalProperties": 2887,
-        "lastUpdated": "2026-11-21T22:04:58.524Z",
+        "lastUpdated": "2026-11-28T23:05:17.806Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3438,8 +3396,8 @@
     {
       "suburb": "LUTWYCHE",
       "stats": {
-        "totalProperties": 2662,
-        "lastUpdated": "2026-11-21T22:04:58.527Z",
+        "totalProperties": 2661,
+        "lastUpdated": "2026-11-28T23:05:17.810Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3448,7 +3406,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 1586,
+            "count": 1585,
             "percentage": 59.6
           },
           {
@@ -3467,7 +3425,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2618,
+            "count": 2617,
             "percentage": 98.3
           },
           {
@@ -3502,7 +3460,7 @@
       "suburb": "MACGREGOR",
       "stats": {
         "totalProperties": 2203,
-        "lastUpdated": "2026-11-21T22:04:58.533Z",
+        "lastUpdated": "2026-11-28T23:05:17.818Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3553,7 +3511,7 @@
       "suburb": "MANLY",
       "stats": {
         "totalProperties": 1898,
-        "lastUpdated": "2026-11-21T22:04:58.536Z",
+        "lastUpdated": "2026-11-28T23:05:17.823Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3595,7 +3553,7 @@
       "suburb": "MANLY WEST",
       "stats": {
         "totalProperties": 4699,
-        "lastUpdated": "2026-11-21T22:04:58.485Z",
+        "lastUpdated": "2026-11-28T23:05:17.767Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3637,7 +3595,7 @@
       "suburb": "MANSFIELD",
       "stats": {
         "totalProperties": 3403,
-        "lastUpdated": "2026-11-21T22:04:58.516Z",
+        "lastUpdated": "2026-11-28T23:05:17.794Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3688,7 +3646,7 @@
       "suburb": "MCDOWALL",
       "stats": {
         "totalProperties": 3285,
-        "lastUpdated": "2026-11-21T22:04:58.518Z",
+        "lastUpdated": "2026-11-28T23:05:17.796Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3746,7 +3704,7 @@
       "suburb": "MILTON",
       "stats": {
         "totalProperties": 2616,
-        "lastUpdated": "2026-11-21T22:04:58.528Z",
+        "lastUpdated": "2026-11-28T23:05:17.812Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3788,7 +3746,7 @@
       "suburb": "MITCHELTON",
       "stats": {
         "totalProperties": 3822,
-        "lastUpdated": "2026-11-21T22:04:58.498Z",
+        "lastUpdated": "2026-11-28T23:05:17.785Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3838,8 +3796,8 @@
     {
       "suburb": "MOGGILL",
       "stats": {
-        "totalProperties": 2026,
-        "lastUpdated": "2026-11-21T22:04:58.535Z",
+        "totalProperties": 2025,
+        "lastUpdated": "2026-11-28T23:05:17.821Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3848,7 +3806,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 2026,
+            "count": 2025,
             "percentage": 100
           }
         ]
@@ -3857,7 +3815,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2026,
+            "count": 2025,
             "percentage": 100
           }
         ],
@@ -3880,8 +3838,8 @@
     {
       "suburb": "MOOROOKA",
       "stats": {
-        "totalProperties": 4992,
-        "lastUpdated": "2026-11-21T22:04:58.482Z",
+        "totalProperties": 4993,
+        "lastUpdated": "2026-11-28T23:05:17.763Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3890,7 +3848,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4884,
+            "count": 4885,
             "percentage": 97.8
           },
           {
@@ -3904,7 +3862,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 4884,
+            "count": 4885,
             "percentage": 97.8
           },
           {
@@ -3936,8 +3894,8 @@
     {
       "suburb": "MORNINGSIDE",
       "stats": {
-        "totalProperties": 5891,
-        "lastUpdated": "2026-11-21T22:04:58.469Z",
+        "totalProperties": 5909,
+        "lastUpdated": "2026-11-28T23:05:17.729Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3946,7 +3904,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 5891,
+            "count": 5909,
             "percentage": 100
           }
         ]
@@ -3955,7 +3913,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 4263,
+            "count": 4281,
             "percentage": 72.4
           },
           {
@@ -3988,7 +3946,7 @@
       "suburb": "MOUNT GRAVATT EAST",
       "stats": {
         "totalProperties": 5135,
-        "lastUpdated": "2026-11-21T22:04:58.478Z",
+        "lastUpdated": "2026-11-28T23:05:17.758Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4044,7 +4002,7 @@
       "suburb": "MURARRIE",
       "stats": {
         "totalProperties": 2620,
-        "lastUpdated": "2026-11-21T22:04:58.528Z",
+        "lastUpdated": "2026-11-28T23:05:17.811Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4106,8 +4064,8 @@
     {
       "suburb": "NEW FARM",
       "stats": {
-        "totalProperties": 6347,
-        "lastUpdated": "2026-11-21T22:04:58.468Z",
+        "totalProperties": 6351,
+        "lastUpdated": "2026-11-28T23:05:17.727Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4116,7 +4074,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 6347,
+            "count": 6351,
             "percentage": 100
           }
         ]
@@ -4125,7 +4083,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 6347,
+            "count": 6351,
             "percentage": 100
           }
         ],
@@ -4149,7 +4107,7 @@
       "suburb": "NEWMARKET",
       "stats": {
         "totalProperties": 2141,
-        "lastUpdated": "2026-11-21T22:04:58.534Z",
+        "lastUpdated": "2026-11-28T23:05:17.819Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4212,7 +4170,7 @@
       "suburb": "NEWSTEAD",
       "stats": {
         "totalProperties": 5637,
-        "lastUpdated": "2026-11-21T22:04:58.474Z",
+        "lastUpdated": "2026-11-28T23:05:17.752Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4254,7 +4212,7 @@
       "suburb": "NORMAN PARK",
       "stats": {
         "totalProperties": 2828,
-        "lastUpdated": "2026-11-21T22:04:58.525Z",
+        "lastUpdated": "2026-11-28T23:05:17.807Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4304,8 +4262,8 @@
     {
       "suburb": "NORTHGATE",
       "stats": {
-        "totalProperties": 2520,
-        "lastUpdated": "2026-11-21T22:04:58.529Z",
+        "totalProperties": 2522,
+        "lastUpdated": "2026-11-28T23:05:17.813Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4314,7 +4272,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 2520,
+            "count": 2522,
             "percentage": 100
           }
         ]
@@ -4323,7 +4281,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2473,
+            "count": 2475,
             "percentage": 98.1
           },
           {
@@ -4356,7 +4314,7 @@
       "suburb": "NUDGEE",
       "stats": {
         "totalProperties": 1823,
-        "lastUpdated": "2026-11-21T22:04:58.537Z",
+        "lastUpdated": "2026-11-28T23:05:17.824Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4406,8 +4364,8 @@
     {
       "suburb": "NUNDAH",
       "stats": {
-        "totalProperties": 7271,
-        "lastUpdated": "2026-11-21T22:04:58.456Z",
+        "totalProperties": 7272,
+        "lastUpdated": "2026-11-28T23:05:17.712Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4421,7 +4379,7 @@
           },
           {
             "day": "WEDNESDAY",
-            "count": 2684,
+            "count": 2685,
             "percentage": 36.9
           }
         ]
@@ -4430,7 +4388,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 7271,
+            "count": 7272,
             "percentage": 100
           }
         ],
@@ -4458,7 +4416,7 @@
       "suburb": "OXLEY",
       "stats": {
         "totalProperties": 3978,
-        "lastUpdated": "2026-11-21T22:04:58.494Z",
+        "lastUpdated": "2026-11-28T23:05:17.779Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4513,8 +4471,8 @@
     {
       "suburb": "PADDINGTON",
       "stats": {
-        "totalProperties": 4237,
-        "lastUpdated": "2026-11-21T22:04:58.488Z",
+        "totalProperties": 4236,
+        "lastUpdated": "2026-11-28T23:05:17.771Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4523,7 +4481,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 4237,
+            "count": 4236,
             "percentage": 100
           }
         ]
@@ -4532,7 +4490,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2686,
+            "count": 2685,
             "percentage": 63.4
           },
           {
@@ -4564,8 +4522,8 @@
     {
       "suburb": "PALLARA",
       "stats": {
-        "totalProperties": 3263,
-        "lastUpdated": "2026-11-21T22:04:58.518Z",
+        "totalProperties": 3264,
+        "lastUpdated": "2026-11-28T23:05:17.797Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4574,7 +4532,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 3263,
+            "count": 3264,
             "percentage": 100
           }
         ]
@@ -4583,7 +4541,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 3263,
+            "count": 3264,
             "percentage": 100
           }
         ],
@@ -4607,7 +4565,7 @@
       "suburb": "PARKINSON",
       "stats": {
         "totalProperties": 3922,
-        "lastUpdated": "2026-11-21T22:04:58.495Z",
+        "lastUpdated": "2026-11-28T23:05:17.781Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4665,7 +4623,7 @@
       "suburb": "RED HILL",
       "stats": {
         "totalProperties": 2389,
-        "lastUpdated": "2026-11-21T22:04:58.530Z",
+        "lastUpdated": "2026-11-28T23:05:17.814Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4715,8 +4673,8 @@
     {
       "suburb": "RICHLANDS",
       "stats": {
-        "totalProperties": 2804,
-        "lastUpdated": "2026-11-21T22:04:58.527Z",
+        "totalProperties": 2806,
+        "lastUpdated": "2026-11-28T23:05:17.809Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4725,7 +4683,7 @@
         "schedule": [
           {
             "day": "WEDNESDAY",
-            "count": 1871,
+            "count": 1873,
             "percentage": 66.7
           },
           {
@@ -4739,7 +4697,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 1871,
+            "count": 1873,
             "percentage": 66.7
           },
           {
@@ -4773,8 +4731,8 @@
     {
       "suburb": "ROCHEDALE",
       "stats": {
-        "totalProperties": 4086,
-        "lastUpdated": "2026-11-21T22:04:58.492Z",
+        "totalProperties": 4127,
+        "lastUpdated": "2026-11-28T23:05:17.776Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4783,7 +4741,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4086,
+            "count": 4127,
             "percentage": 100
           }
         ]
@@ -4792,7 +4750,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 4086,
+            "count": 4127,
             "percentage": 100
           }
         ],
@@ -4816,7 +4774,7 @@
       "suburb": "RUNCORN",
       "stats": {
         "totalProperties": 5566,
-        "lastUpdated": "2026-11-21T22:04:58.475Z",
+        "lastUpdated": "2026-11-28T23:05:17.754Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4866,8 +4824,8 @@
     {
       "suburb": "SALISBURY",
       "stats": {
-        "totalProperties": 2958,
-        "lastUpdated": "2026-11-21T22:04:58.523Z",
+        "totalProperties": 2959,
+        "lastUpdated": "2026-11-28T23:05:17.804Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4876,7 +4834,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 2957,
+            "count": 2958,
             "percentage": 100
           },
           {
@@ -4890,7 +4848,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2312,
+            "count": 2313,
             "percentage": 78.2
           },
           {
@@ -4922,8 +4880,8 @@
     {
       "suburb": "SANDGATE",
       "stats": {
-        "totalProperties": 1957,
-        "lastUpdated": "2026-11-21T22:04:58.535Z",
+        "totalProperties": 1958,
+        "lastUpdated": "2026-11-28T23:05:17.822Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4932,7 +4890,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 1957,
+            "count": 1958,
             "percentage": 100
           }
         ]
@@ -4941,7 +4899,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 1957,
+            "count": 1958,
             "percentage": 100
           }
         ],
@@ -4965,7 +4923,7 @@
       "suburb": "SHERWOOD",
       "stats": {
         "totalProperties": 2841,
-        "lastUpdated": "2026-11-21T22:04:58.525Z",
+        "lastUpdated": "2026-11-28T23:05:17.807Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5007,7 +4965,7 @@
       "suburb": "SINNAMON PARK",
       "stats": {
         "totalProperties": 2267,
-        "lastUpdated": "2026-11-21T22:04:58.532Z",
+        "lastUpdated": "2026-11-28T23:05:17.817Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5048,8 +5006,8 @@
     {
       "suburb": "SOUTH BRISBANE",
       "stats": {
-        "totalProperties": 9258,
-        "lastUpdated": "2026-11-21T22:04:58.446Z",
+        "totalProperties": 9256,
+        "lastUpdated": "2026-11-28T23:05:17.700Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5058,7 +5016,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 9258,
+            "count": 9256,
             "percentage": 100
           }
         ]
@@ -5067,7 +5025,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 9258,
+            "count": 9256,
             "percentage": 100
           }
         ],
@@ -5091,7 +5049,7 @@
       "suburb": "SPRING HILL",
       "stats": {
         "totalProperties": 4188,
-        "lastUpdated": "2026-11-21T22:04:58.490Z",
+        "lastUpdated": "2026-11-28T23:05:17.774Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5132,8 +5090,8 @@
     {
       "suburb": "ST LUCIA",
       "stats": {
-        "totalProperties": 5105,
-        "lastUpdated": "2026-11-21T22:04:58.480Z",
+        "totalProperties": 5107,
+        "lastUpdated": "2026-11-28T23:05:17.760Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5142,7 +5100,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 5105,
+            "count": 5107,
             "percentage": 100
           }
         ]
@@ -5151,7 +5109,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 5105,
+            "count": 5107,
             "percentage": 100
           }
         ],
@@ -5174,8 +5132,8 @@
     {
       "suburb": "STAFFORD",
       "stats": {
-        "totalProperties": 3429,
-        "lastUpdated": "2026-11-21T22:04:58.516Z",
+        "totalProperties": 3430,
+        "lastUpdated": "2026-11-28T23:05:17.794Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5184,7 +5142,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 3429,
+            "count": 3430,
             "percentage": 100
           }
         ]
@@ -5193,7 +5151,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2258,
+            "count": 2259,
             "percentage": 65.9
           },
           {
@@ -5225,8 +5183,8 @@
     {
       "suburb": "STAFFORD HEIGHTS",
       "stats": {
-        "totalProperties": 2817,
-        "lastUpdated": "2026-11-21T22:04:58.526Z",
+        "totalProperties": 2818,
+        "lastUpdated": "2026-11-28T23:05:17.808Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5235,7 +5193,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 2260,
+            "count": 2261,
             "percentage": 80.2
           },
           {
@@ -5249,7 +5207,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 2817,
+            "count": 2818,
             "percentage": 100
           }
         ],
@@ -5277,7 +5235,7 @@
       "suburb": "SUNNYBANK",
       "stats": {
         "totalProperties": 3635,
-        "lastUpdated": "2026-11-21T22:04:58.512Z",
+        "lastUpdated": "2026-11-28T23:05:17.789Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5327,23 +5285,23 @@
     {
       "suburb": "SUNNYBANK HILLS",
       "stats": {
-        "totalProperties": 6416,
-        "lastUpdated": "2026-11-21T22:04:58.465Z",
+        "totalProperties": 6433,
+        "lastUpdated": "2026-11-28T23:05:17.723Z",
         "dataCompleteness": 100
       },
       "collection": {
         "primaryDay": "FRIDAY",
-        "dayUniformity": 63,
+        "dayUniformity": 63.1,
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4045,
-            "percentage": 63
+            "count": 4062,
+            "percentage": 63.1
           },
           {
             "day": "THURSDAY",
             "count": 2371,
-            "percentage": 37
+            "percentage": 36.9
           }
         ]
       },
@@ -5351,24 +5309,24 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 4016,
-            "percentage": 62.6
+            "count": 4033,
+            "percentage": 62.7
           },
           {
             "zone": "ZONE 2",
             "count": 2400,
-            "percentage": 37.4
+            "percentage": 37.3
           }
         ],
         "primaryZone": "ZONE 1",
-        "zoneUniformity": 62.6
+        "zoneUniformity": 62.7
       },
       "dataQuality": {
         "level": "low",
         "confidence": 0.31,
         "warnings": [
-          "Multiple collection days detected (63% on FRIDAY)",
-          "Mixed zones with low uniformity (2 zones, 62.6% in primary)"
+          "Multiple collection days detected (63.1% on FRIDAY)",
+          "Mixed zones with low uniformity (2 zones, 62.7% in primary)"
         ],
         "flags": [
           "MULTIPLE_DAYS",
@@ -5379,14 +5337,14 @@
         "source": "estimated",
         "confidence": 0.3,
         "pattern": "MIXED",
-        "notes": "Multiple zones with no clear majority (ZONE 1: 62.6%, ZONE 2: 37.4%)"
+        "notes": "Multiple zones with no clear majority (ZONE 1: 62.7%, ZONE 2: 37.3%)"
       }
     },
     {
       "suburb": "TAIGUM",
       "stats": {
-        "totalProperties": 3191,
-        "lastUpdated": "2026-11-21T22:04:58.520Z",
+        "totalProperties": 3190,
+        "lastUpdated": "2026-11-28T23:05:17.800Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5395,7 +5353,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 2051,
+            "count": 2050,
             "percentage": 64.3
           },
           {
@@ -5409,7 +5367,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 3191,
+            "count": 3190,
             "percentage": 100
           }
         ],
@@ -5437,7 +5395,7 @@
       "suburb": "TARINGA",
       "stats": {
         "totalProperties": 4562,
-        "lastUpdated": "2026-11-21T22:04:58.486Z",
+        "lastUpdated": "2026-11-28T23:05:17.769Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5493,7 +5451,7 @@
       "suburb": "TARRAGINDI",
       "stats": {
         "totalProperties": 4207,
-        "lastUpdated": "2026-11-21T22:04:58.489Z",
+        "lastUpdated": "2026-11-28T23:05:17.773Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5549,7 +5507,7 @@
       "suburb": "TENERIFFE",
       "stats": {
         "totalProperties": 3095,
-        "lastUpdated": "2026-11-21T22:04:58.522Z",
+        "lastUpdated": "2026-11-28T23:05:17.802Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5591,7 +5549,7 @@
       "suburb": "THE GAP",
       "stats": {
         "totalProperties": 6707,
-        "lastUpdated": "2026-11-21T22:04:58.461Z",
+        "lastUpdated": "2026-11-28T23:05:17.717Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5647,7 +5605,7 @@
       "suburb": "TINGALPA",
       "stats": {
         "totalProperties": 3843,
-        "lastUpdated": "2026-11-21T22:04:58.497Z",
+        "lastUpdated": "2026-11-28T23:05:17.784Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5704,8 +5662,8 @@
     {
       "suburb": "TOOWONG",
       "stats": {
-        "totalProperties": 6912,
-        "lastUpdated": "2026-11-21T22:04:58.458Z",
+        "totalProperties": 6913,
+        "lastUpdated": "2026-11-28T23:05:17.713Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5714,7 +5672,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 6911,
+            "count": 6912,
             "percentage": 100
           },
           {
@@ -5733,7 +5691,7 @@
           },
           {
             "zone": "ZONE 2",
-            "count": 1369,
+            "count": 1370,
             "percentage": 19.8
           }
         ],
@@ -5761,7 +5719,7 @@
       "suburb": "UPPER KEDRON",
       "stats": {
         "totalProperties": 2264,
-        "lastUpdated": "2026-11-21T22:04:58.532Z",
+        "lastUpdated": "2026-11-28T23:05:17.817Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5811,8 +5769,8 @@
     {
       "suburb": "UPPER MOUNT GRAVATT",
       "stats": {
-        "totalProperties": 4805,
-        "lastUpdated": "2026-11-21T22:04:58.484Z",
+        "totalProperties": 4809,
+        "lastUpdated": "2026-11-28T23:05:17.766Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5821,7 +5779,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 4805,
+            "count": 4809,
             "percentage": 100
           }
         ]
@@ -5830,7 +5788,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 4805,
+            "count": 4809,
             "percentage": 100
           }
         ],
@@ -5853,8 +5811,8 @@
     {
       "suburb": "WAKERLEY",
       "stats": {
-        "totalProperties": 3113,
-        "lastUpdated": "2026-11-21T22:04:58.521Z",
+        "totalProperties": 3114,
+        "lastUpdated": "2026-11-28T23:05:17.802Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5863,7 +5821,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 3113,
+            "count": 3114,
             "percentage": 100
           }
         ]
@@ -5872,7 +5830,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 3065,
+            "count": 3066,
             "percentage": 98.5
           },
           {
@@ -5904,8 +5862,8 @@
     {
       "suburb": "WAVELL HEIGHTS",
       "stats": {
-        "totalProperties": 4137,
-        "lastUpdated": "2026-11-21T22:04:58.490Z",
+        "totalProperties": 4138,
+        "lastUpdated": "2026-11-28T23:05:17.775Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5914,7 +5872,7 @@
         "schedule": [
           {
             "day": "THURSDAY",
-            "count": 3742,
+            "count": 3743,
             "percentage": 90.5
           },
           {
@@ -5928,7 +5886,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 2490,
+            "count": 2491,
             "percentage": 60.2
           },
           {
@@ -5963,7 +5921,7 @@
       "suburb": "WEST END",
       "stats": {
         "totalProperties": 8576,
-        "lastUpdated": "2026-11-21T22:04:58.454Z",
+        "lastUpdated": "2026-11-28T23:05:17.709Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6004,8 +5962,8 @@
     {
       "suburb": "WINDSOR",
       "stats": {
-        "totalProperties": 3707,
-        "lastUpdated": "2026-11-21T22:04:58.499Z",
+        "totalProperties": 3708,
+        "lastUpdated": "2026-11-28T23:05:17.788Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6019,7 +5977,7 @@
           },
           {
             "day": "WEDNESDAY",
-            "count": 1357,
+            "count": 1358,
             "percentage": 36.6
           },
           {
@@ -6038,7 +5996,7 @@
           },
           {
             "zone": "ZONE 2",
-            "count": 1489,
+            "count": 1490,
             "percentage": 40.2
           }
         ],
@@ -6067,8 +6025,8 @@
     {
       "suburb": "WISHART",
       "stats": {
-        "totalProperties": 3823,
-        "lastUpdated": "2026-11-21T22:04:58.498Z",
+        "totalProperties": 3824,
+        "lastUpdated": "2026-11-28T23:05:17.784Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6077,7 +6035,7 @@
         "schedule": [
           {
             "day": "FRIDAY",
-            "count": 3823,
+            "count": 3824,
             "percentage": 100
           }
         ]
@@ -6086,7 +6044,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 3823,
+            "count": 3824,
             "percentage": 100
           }
         ],
@@ -6110,7 +6068,7 @@
       "suburb": "WOOLLOONGABBA",
       "stats": {
         "totalProperties": 4658,
-        "lastUpdated": "2026-11-21T22:04:58.486Z",
+        "lastUpdated": "2026-11-28T23:05:17.768Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6167,23 +6125,23 @@
     {
       "suburb": "WOOLOOWIN",
       "stats": {
-        "totalProperties": 1807,
-        "lastUpdated": "2026-11-21T22:04:58.537Z",
+        "totalProperties": 1810,
+        "lastUpdated": "2026-11-28T23:05:17.824Z",
         "dataCompleteness": 100
       },
       "collection": {
         "primaryDay": "WEDNESDAY",
-        "dayUniformity": 89.8,
+        "dayUniformity": 89.7,
         "schedule": [
           {
             "day": "WEDNESDAY",
             "count": 1623,
-            "percentage": 89.8
+            "percentage": 89.7
           },
           {
             "day": "TUESDAY",
-            "count": 184,
-            "percentage": 10.2
+            "count": 187,
+            "percentage": 10.3
           }
         ]
       },
@@ -6192,22 +6150,22 @@
           {
             "zone": "ZONE 2",
             "count": 1623,
-            "percentage": 89.8
+            "percentage": 89.7
           },
           {
             "zone": "ZONE 1",
-            "count": 184,
-            "percentage": 10.2
+            "count": 187,
+            "percentage": 10.3
           }
         ],
         "primaryZone": "ZONE 2",
-        "zoneUniformity": 89.8
+        "zoneUniformity": 89.7
       },
       "dataQuality": {
         "level": "low",
         "confidence": 0.45,
         "warnings": [
-          "Multiple collection days detected (89.8% on WEDNESDAY)",
+          "Multiple collection days detected (89.7% on WEDNESDAY)",
           "Multiple zones detected (2 zones)"
         ],
         "flags": [
@@ -6219,14 +6177,14 @@
         "source": "estimated",
         "confidence": 0.5,
         "pattern": "ZONE_2_DEFAULT",
-        "notes": "Mixed zones - using dominant ZONE 2 pattern (89.8%)"
+        "notes": "Mixed zones - using dominant ZONE 2 pattern (89.7%)"
       }
     },
     {
       "suburb": "WYNNUM",
       "stats": {
         "totalProperties": 6511,
-        "lastUpdated": "2026-11-21T22:04:58.463Z",
+        "lastUpdated": "2026-11-28T23:05:17.722Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6276,8 +6234,8 @@
     {
       "suburb": "WYNNUM WEST",
       "stats": {
-        "totalProperties": 5125,
-        "lastUpdated": "2026-11-21T22:04:58.479Z",
+        "totalProperties": 5126,
+        "lastUpdated": "2026-11-28T23:05:17.759Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6286,7 +6244,7 @@
         "schedule": [
           {
             "day": "MONDAY",
-            "count": 5125,
+            "count": 5126,
             "percentage": 100
           }
         ]
@@ -6295,7 +6253,7 @@
         "distribution": [
           {
             "zone": "ZONE 1",
-            "count": 5110,
+            "count": 5111,
             "percentage": 99.7
           },
           {
@@ -6327,8 +6285,8 @@
     {
       "suburb": "YERONGA",
       "stats": {
-        "totalProperties": 3208,
-        "lastUpdated": "2026-11-21T22:04:58.519Z",
+        "totalProperties": 3216,
+        "lastUpdated": "2026-11-28T23:05:17.799Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6337,7 +6295,7 @@
         "schedule": [
           {
             "day": "TUESDAY",
-            "count": 3208,
+            "count": 3216,
             "percentage": 100
           }
         ]
@@ -6346,7 +6304,7 @@
         "distribution": [
           {
             "zone": "ZONE 2",
-            "count": 3208,
+            "count": 3216,
             "percentage": 100
           }
         ],
@@ -6370,7 +6328,7 @@
       "suburb": "ZILLMERE",
       "stats": {
         "totalProperties": 4057,
-        "lastUpdated": "2026-11-21T22:04:58.492Z",
+        "lastUpdated": "2026-11-28T23:05:17.777Z",
         "dataCompleteness": 100
       },
       "collection": {

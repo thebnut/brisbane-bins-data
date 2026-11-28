@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-21T22:04:58.546Z",
+  "generated": "2026-11-28T23:05:17.835Z",
   "suburbs": {
     "ACACIA RIDGE": {
       "day": "WEDNESDAY",
@@ -45,7 +45,7 @@
       "day": "WEDNESDAY",
       "dayUniformity": 100,
       "zone": "ZONE 1",
-      "zoneUniformity": 90.9,
+      "zoneUniformity": 91,
       "confidence": 0.68,
       "pattern": "ZONE_1_DEFAULT"
     },
@@ -235,7 +235,7 @@
     },
     "CHERMSIDE WEST": {
       "day": "TUESDAY",
-      "dayUniformity": 55.5,
+      "dayUniformity": 55.4,
       "zone": "ZONE 1",
       "zoneUniformity": 77.6,
       "confidence": 0.39,
@@ -253,7 +253,7 @@
       "day": "FRIDAY",
       "dayUniformity": 100,
       "zone": "ZONE 1",
-      "zoneUniformity": 81.6,
+      "zoneUniformity": 81.5,
       "confidence": 0.61,
       "pattern": "ZONE_1_DEFAULT"
     },
@@ -281,17 +281,9 @@
       "confidence": 0.67,
       "pattern": "ZONE_2_DEFAULT"
     },
-    "DEAGON": {
-      "day": "FRIDAY",
-      "dayUniformity": 100,
-      "zone": "ZONE 1",
-      "zoneUniformity": 100,
-      "confidence": 0.95,
-      "pattern": "ZONE_1_DEFAULT"
-    },
     "DOOLANDELLA": {
       "day": "TUESDAY",
-      "dayUniformity": 75.9,
+      "dayUniformity": 76,
       "zone": "ZONE 1",
       "zoneUniformity": 100,
       "confidence": 0.5,
@@ -437,7 +429,7 @@
       "day": "WEDNESDAY",
       "dayUniformity": 100,
       "zone": "ZONE 2",
-      "zoneUniformity": 56.1,
+      "zoneUniformity": 56.2,
       "confidence": 0.42,
       "pattern": "MIXED"
     },
@@ -843,9 +835,9 @@
     },
     "SUNNYBANK HILLS": {
       "day": "FRIDAY",
-      "dayUniformity": 63,
+      "dayUniformity": 63.1,
       "zone": "ZONE 1",
-      "zoneUniformity": 62.6,
+      "zoneUniformity": 62.7,
       "confidence": 0.31,
       "pattern": "MIXED"
     },
@@ -971,9 +963,9 @@
     },
     "WOOLOOWIN": {
       "day": "WEDNESDAY",
-      "dayUniformity": 89.8,
+      "dayUniformity": 89.7,
       "zone": "ZONE 2",
-      "zoneUniformity": 89.8,
+      "zoneUniformity": 89.7,
       "confidence": 0.45,
       "pattern": "ZONE_2_DEFAULT"
     },

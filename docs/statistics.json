@@ -1,17 +1,17 @@
 {
-  "generated": "2026-11-21T22:04:58.547Z",
+  "generated": "2026-11-28T23:05:17.836Z",
   "summary": {
-    "totalSuburbs": 126,
-    "totalProperties": 492977,
-    "averagePropertiesPerSuburb": 3913,
+    "totalSuburbs": 125,
+    "totalProperties": 491449,
+    "averagePropertiesPerSuburb": 3932,
     "dataQuality": {
-      "high": 40,
+      "high": 39,
       "medium": 45,
       "low": 41
     },
     "patterns": {
       "override": 2,
-      "estimated": 124,
+      "estimated": 123,
       "none": 0
     }
   },
@@ -19,12 +19,12 @@
     "WEDNESDAY": 30,
     "THURSDAY": 25,
     "TUESDAY": 29,
-    "FRIDAY": 24,
+    "FRIDAY": 23,
     "MONDAY": 18
   },
   "zones": {
-    "ZONE 2": 231497,
-    "ZONE 1": 261480
+    "ZONE 2": 231584,
+    "ZONE 1": 259865
   },
   "warnings": [
     "ACACIA RIDGE: Multiple collection days detected (77.6% on WEDNESDAY), Mixed zones with low uniformity (2 zones, 77.6% in primary)",
