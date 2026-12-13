@@ -1,9 +1,9 @@
 {
   "metadata": {
     "version": "2.0",
-    "generated": "2026-12-05T23:20:23.949Z",
+    "generated": "2026-12-13T06:52:34.341Z",
     "dataSource": "Brisbane City Council Open Data",
-    "processingTime": 2975.88789211,
+    "processingTime": 2687.606351521,
     "suburbCount": 125,
     "totalProperties": 491449
   },
@@ -12,7 +12,7 @@
       "suburb": "ACACIA RIDGE",
       "stats": {
         "totalProperties": 3801,
-        "lastUpdated": "2026-12-05T23:20:23.913Z",
+        "lastUpdated": "2026-12-13T06:52:34.305Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -70,7 +70,7 @@
       "suburb": "ALBION",
       "stats": {
         "totalProperties": 2271,
-        "lastUpdated": "2026-12-05T23:20:23.936Z",
+        "lastUpdated": "2026-12-13T06:52:34.327Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -128,7 +128,7 @@
       "suburb": "ALDERLEY",
       "stats": {
         "totalProperties": 3152,
-        "lastUpdated": "2026-12-05T23:20:23.923Z",
+        "lastUpdated": "2026-12-13T06:52:34.315Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -186,7 +186,7 @@
       "suburb": "ALGESTER",
       "stats": {
         "totalProperties": 3535,
-        "lastUpdated": "2026-12-05T23:20:23.916Z",
+        "lastUpdated": "2026-12-13T06:52:34.308Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -247,7 +247,7 @@
       "suburb": "ANNERLEY",
       "stats": {
         "totalProperties": 5296,
-        "lastUpdated": "2026-12-05T23:20:23.889Z",
+        "lastUpdated": "2026-12-13T06:52:34.280Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -315,7 +315,7 @@
       "suburb": "ASCOT",
       "stats": {
         "totalProperties": 3397,
-        "lastUpdated": "2026-12-05T23:20:23.919Z",
+        "lastUpdated": "2026-12-13T06:52:34.310Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -366,7 +366,7 @@
       "suburb": "ASHGROVE",
       "stats": {
         "totalProperties": 5345,
-        "lastUpdated": "2026-12-05T23:20:23.888Z",
+        "lastUpdated": "2026-12-13T06:52:34.279Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -424,7 +424,7 @@
       "suburb": "ASPLEY",
       "stats": {
         "totalProperties": 5025,
-        "lastUpdated": "2026-12-05T23:20:23.894Z",
+        "lastUpdated": "2026-12-13T06:52:34.284Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -497,7 +497,7 @@
       "suburb": "AUCHENFLOWER",
       "stats": {
         "totalProperties": 3246,
-        "lastUpdated": "2026-12-05T23:20:23.921Z",
+        "lastUpdated": "2026-12-13T06:52:34.312Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -539,7 +539,7 @@
       "suburb": "BALD HILLS",
       "stats": {
         "totalProperties": 2798,
-        "lastUpdated": "2026-12-05T23:20:23.930Z",
+        "lastUpdated": "2026-12-13T06:52:34.322Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -590,7 +590,7 @@
       "suburb": "BALMORAL",
       "stats": {
         "totalProperties": 1824,
-        "lastUpdated": "2026-12-05T23:20:23.941Z",
+        "lastUpdated": "2026-12-13T06:52:34.333Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -641,7 +641,7 @@
       "suburb": "BANYO",
       "stats": {
         "totalProperties": 2849,
-        "lastUpdated": "2026-12-05T23:20:23.928Z",
+        "lastUpdated": "2026-12-13T06:52:34.319Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -692,7 +692,7 @@
       "suburb": "BARDON",
       "stats": {
         "totalProperties": 3870,
-        "lastUpdated": "2026-12-05T23:20:23.910Z",
+        "lastUpdated": "2026-12-13T06:52:34.301Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -750,7 +750,7 @@
       "suburb": "BELLBOWRIE",
       "stats": {
         "totalProperties": 2027,
-        "lastUpdated": "2026-12-05T23:20:23.939Z",
+        "lastUpdated": "2026-12-13T06:52:34.331Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -792,7 +792,7 @@
       "suburb": "BOONDALL",
       "stats": {
         "totalProperties": 3945,
-        "lastUpdated": "2026-12-05T23:20:23.908Z",
+        "lastUpdated": "2026-12-13T06:52:34.299Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -853,7 +853,7 @@
       "suburb": "BOWEN HILLS",
       "stats": {
         "totalProperties": 3470,
-        "lastUpdated": "2026-12-05T23:20:23.917Z",
+        "lastUpdated": "2026-12-13T06:52:34.308Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -904,7 +904,7 @@
       "suburb": "BRACKEN RIDGE",
       "stats": {
         "totalProperties": 6681,
-        "lastUpdated": "2026-12-05T23:20:23.872Z",
+        "lastUpdated": "2026-12-13T06:52:34.262Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -955,7 +955,7 @@
       "suburb": "BRIDGEMAN DOWNS",
       "stats": {
         "totalProperties": 4517,
-        "lastUpdated": "2026-12-05T23:20:23.900Z",
+        "lastUpdated": "2026-12-13T06:52:34.291Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1002,7 +1002,7 @@
       "suburb": "BRIGHTON",
       "stats": {
         "totalProperties": 4006,
-        "lastUpdated": "2026-12-05T23:20:23.906Z",
+        "lastUpdated": "2026-12-13T06:52:34.298Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1044,7 +1044,7 @@
       "suburb": "BULIMBA",
       "stats": {
         "totalProperties": 3618,
-        "lastUpdated": "2026-12-05T23:20:23.915Z",
+        "lastUpdated": "2026-12-13T06:52:34.306Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1095,7 +1095,7 @@
       "suburb": "CALAMVALE",
       "stats": {
         "totalProperties": 6856,
-        "lastUpdated": "2026-12-05T23:20:23.869Z",
+        "lastUpdated": "2026-12-13T06:52:34.259Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1151,7 +1151,7 @@
       "suburb": "CAMP HILL",
       "stats": {
         "totalProperties": 4957,
-        "lastUpdated": "2026-12-05T23:20:23.896Z",
+        "lastUpdated": "2026-12-13T06:52:34.287Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1209,7 +1209,7 @@
       "suburb": "CANNON HILL",
       "stats": {
         "totalProperties": 2986,
-        "lastUpdated": "2026-12-05T23:20:23.925Z",
+        "lastUpdated": "2026-12-13T06:52:34.317Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1251,7 +1251,7 @@
       "suburb": "CARINA",
       "stats": {
         "totalProperties": 5530,
-        "lastUpdated": "2026-12-05T23:20:23.888Z",
+        "lastUpdated": "2026-12-13T06:52:34.278Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1298,7 +1298,7 @@
       "suburb": "CARINA HEIGHTS",
       "stats": {
         "totalProperties": 3322,
-        "lastUpdated": "2026-12-05T23:20:23.919Z",
+        "lastUpdated": "2026-12-13T06:52:34.310Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1340,7 +1340,7 @@
       "suburb": "CARINDALE",
       "stats": {
         "totalProperties": 5829,
-        "lastUpdated": "2026-12-05T23:20:23.881Z",
+        "lastUpdated": "2026-12-13T06:52:34.271Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1391,7 +1391,7 @@
       "suburb": "CARSELDINE",
       "stats": {
         "totalProperties": 4231,
-        "lastUpdated": "2026-12-05T23:20:23.902Z",
+        "lastUpdated": "2026-12-13T06:52:34.293Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1433,7 +1433,7 @@
       "suburb": "CHAPEL HILL",
       "stats": {
         "totalProperties": 3857,
-        "lastUpdated": "2026-12-05T23:20:23.911Z",
+        "lastUpdated": "2026-12-13T06:52:34.302Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1475,7 +1475,7 @@
       "suburb": "CHERMSIDE",
       "stats": {
         "totalProperties": 6399,
-        "lastUpdated": "2026-12-05T23:20:23.877Z",
+        "lastUpdated": "2026-12-13T06:52:34.268Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1526,7 +1526,7 @@
       "suburb": "CHERMSIDE WEST",
       "stats": {
         "totalProperties": 2657,
-        "lastUpdated": "2026-12-05T23:20:23.931Z",
+        "lastUpdated": "2026-12-13T06:52:34.323Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1589,7 +1589,7 @@
       "suburb": "CLAYFIELD",
       "stats": {
         "totalProperties": 5736,
-        "lastUpdated": "2026-12-05T23:20:23.884Z",
+        "lastUpdated": "2026-12-13T06:52:34.275Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1640,7 +1640,7 @@
       "suburb": "COOPERS PLAINS",
       "stats": {
         "totalProperties": 2995,
-        "lastUpdated": "2026-12-05T23:20:23.925Z",
+        "lastUpdated": "2026-12-13T06:52:34.316Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1691,7 +1691,7 @@
       "suburb": "COORPAROO",
       "stats": {
         "totalProperties": 8941,
-        "lastUpdated": "2026-12-05T23:20:23.860Z",
+        "lastUpdated": "2026-12-13T06:52:34.250Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1754,7 +1754,7 @@
       "suburb": "CORINDA",
       "stats": {
         "totalProperties": 2217,
-        "lastUpdated": "2026-12-05T23:20:23.937Z",
+        "lastUpdated": "2026-12-13T06:52:34.329Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1801,7 +1801,7 @@
       "suburb": "DARRA",
       "stats": {
         "totalProperties": 2132,
-        "lastUpdated": "2026-12-05T23:20:23.938Z",
+        "lastUpdated": "2026-12-13T06:52:34.330Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1852,7 +1852,7 @@
       "suburb": "DOOLANDELLA",
       "stats": {
         "totalProperties": 2905,
-        "lastUpdated": "2026-12-05T23:20:23.927Z",
+        "lastUpdated": "2026-12-13T06:52:34.318Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1903,7 +1903,7 @@
       "suburb": "DURACK",
       "stats": {
         "totalProperties": 2296,
-        "lastUpdated": "2026-12-05T23:20:23.934Z",
+        "lastUpdated": "2026-12-13T06:52:34.326Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -1966,7 +1966,7 @@
       "suburb": "EAST BRISBANE",
       "stats": {
         "totalProperties": 3238,
-        "lastUpdated": "2026-12-05T23:20:23.921Z",
+        "lastUpdated": "2026-12-13T06:52:34.313Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2013,7 +2013,7 @@
       "suburb": "EIGHT MILE PLAINS",
       "stats": {
         "totalProperties": 5801,
-        "lastUpdated": "2026-12-05T23:20:23.883Z",
+        "lastUpdated": "2026-12-13T06:52:34.274Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2055,7 +2055,7 @@
       "suburb": "ENOGGERA",
       "stats": {
         "totalProperties": 2193,
-        "lastUpdated": "2026-12-05T23:20:23.938Z",
+        "lastUpdated": "2026-12-13T06:52:34.329Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2113,7 +2113,7 @@
       "suburb": "EVERTON PARK",
       "stats": {
         "totalProperties": 4980,
-        "lastUpdated": "2026-12-05T23:20:23.895Z",
+        "lastUpdated": "2026-12-13T06:52:34.286Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2171,7 +2171,7 @@
       "suburb": "FERNY GROVE",
       "stats": {
         "totalProperties": 2291,
-        "lastUpdated": "2026-12-05T23:20:23.935Z",
+        "lastUpdated": "2026-12-13T06:52:34.326Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2213,7 +2213,7 @@
       "suburb": "FITZGIBBON",
       "stats": {
         "totalProperties": 2496,
-        "lastUpdated": "2026-12-05T23:20:23.933Z",
+        "lastUpdated": "2026-12-13T06:52:34.325Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2264,7 +2264,7 @@
       "suburb": "FOREST LAKE",
       "stats": {
         "totalProperties": 8329,
-        "lastUpdated": "2026-12-05T23:20:23.864Z",
+        "lastUpdated": "2026-12-13T06:52:34.254Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2315,7 +2315,7 @@
       "suburb": "FORTITUDE VALLEY",
       "stats": {
         "totalProperties": 6577,
-        "lastUpdated": "2026-12-05T23:20:23.873Z",
+        "lastUpdated": "2026-12-13T06:52:34.263Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2366,7 +2366,7 @@
       "suburb": "GEEBUNG",
       "stats": {
         "totalProperties": 2604,
-        "lastUpdated": "2026-12-05T23:20:23.932Z",
+        "lastUpdated": "2026-12-13T06:52:34.324Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2429,7 +2429,7 @@
       "suburb": "GORDON PARK",
       "stats": {
         "totalProperties": 2020,
-        "lastUpdated": "2026-12-05T23:20:23.940Z",
+        "lastUpdated": "2026-12-13T06:52:34.332Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2471,7 +2471,7 @@
       "suburb": "GRACEVILLE",
       "stats": {
         "totalProperties": 1828,
-        "lastUpdated": "2026-12-05T23:20:23.941Z",
+        "lastUpdated": "2026-12-13T06:52:34.333Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2522,7 +2522,7 @@
       "suburb": "GRANGE",
       "stats": {
         "totalProperties": 1732,
-        "lastUpdated": "2026-12-05T23:20:23.942Z",
+        "lastUpdated": "2026-12-13T06:52:34.334Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2578,7 +2578,7 @@
       "suburb": "GREENSLOPES",
       "stats": {
         "totalProperties": 3889,
-        "lastUpdated": "2026-12-05T23:20:23.909Z",
+        "lastUpdated": "2026-12-13T06:52:34.301Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2629,7 +2629,7 @@
       "suburb": "HAMILTON",
       "stats": {
         "totalProperties": 5670,
-        "lastUpdated": "2026-12-05T23:20:23.885Z",
+        "lastUpdated": "2026-12-13T06:52:34.275Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2671,7 +2671,7 @@
       "suburb": "HAWTHORNE",
       "stats": {
         "totalProperties": 2282,
-        "lastUpdated": "2026-12-05T23:20:23.935Z",
+        "lastUpdated": "2026-12-13T06:52:34.327Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2713,7 +2713,7 @@
       "suburb": "HEATHWOOD",
       "stats": {
         "totalProperties": 1930,
-        "lastUpdated": "2026-12-05T23:20:23.940Z",
+        "lastUpdated": "2026-12-13T06:52:34.332Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2755,7 +2755,7 @@
       "suburb": "HENDRA",
       "stats": {
         "totalProperties": 2101,
-        "lastUpdated": "2026-12-05T23:20:23.939Z",
+        "lastUpdated": "2026-12-13T06:52:34.330Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2806,7 +2806,7 @@
       "suburb": "HIGHGATE HILL",
       "stats": {
         "totalProperties": 2383,
-        "lastUpdated": "2026-12-05T23:20:23.934Z",
+        "lastUpdated": "2026-12-13T06:52:34.326Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2848,7 +2848,7 @@
       "suburb": "HOLLAND PARK",
       "stats": {
         "totalProperties": 3173,
-        "lastUpdated": "2026-12-05T23:20:23.923Z",
+        "lastUpdated": "2026-12-13T06:52:34.314Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2899,7 +2899,7 @@
       "suburb": "HOLLAND PARK WEST",
       "stats": {
         "totalProperties": 2824,
-        "lastUpdated": "2026-12-05T23:20:23.929Z",
+        "lastUpdated": "2026-12-13T06:52:34.321Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -2960,7 +2960,7 @@
       "suburb": "INALA",
       "stats": {
         "totalProperties": 5066,
-        "lastUpdated": "2026-12-05T23:20:23.893Z",
+        "lastUpdated": "2026-12-13T06:52:34.284Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3018,7 +3018,7 @@
       "suburb": "INDOOROOPILLY",
       "stats": {
         "totalProperties": 6421,
-        "lastUpdated": "2026-12-05T23:20:23.876Z",
+        "lastUpdated": "2026-12-13T06:52:34.266Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3069,7 +3069,7 @@
       "suburb": "JINDALEE",
       "stats": {
         "totalProperties": 2025,
-        "lastUpdated": "2026-12-05T23:20:23.939Z",
+        "lastUpdated": "2026-12-13T06:52:34.331Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3111,7 +3111,7 @@
       "suburb": "KANGAROO POINT",
       "stats": {
         "totalProperties": 5816,
-        "lastUpdated": "2026-12-05T23:20:23.883Z",
+        "lastUpdated": "2026-12-13T06:52:34.273Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3153,7 +3153,7 @@
       "suburb": "KEDRON",
       "stats": {
         "totalProperties": 4411,
-        "lastUpdated": "2026-12-05T23:20:23.901Z",
+        "lastUpdated": "2026-12-13T06:52:34.292Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3211,7 +3211,7 @@
       "suburb": "KELVIN GROVE",
       "stats": {
         "totalProperties": 3566,
-        "lastUpdated": "2026-12-05T23:20:23.915Z",
+        "lastUpdated": "2026-12-13T06:52:34.307Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3262,7 +3262,7 @@
       "suburb": "KENMORE",
       "stats": {
         "totalProperties": 4088,
-        "lastUpdated": "2026-12-05T23:20:23.905Z",
+        "lastUpdated": "2026-12-13T06:52:34.297Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3313,7 +3313,7 @@
       "suburb": "KEPERRA",
       "stats": {
         "totalProperties": 2958,
-        "lastUpdated": "2026-12-05T23:20:23.926Z",
+        "lastUpdated": "2026-12-13T06:52:34.318Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3355,7 +3355,7 @@
       "suburb": "KURABY",
       "stats": {
         "totalProperties": 2887,
-        "lastUpdated": "2026-12-05T23:20:23.927Z",
+        "lastUpdated": "2026-12-13T06:52:34.319Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3397,7 +3397,7 @@
       "suburb": "LUTWYCHE",
       "stats": {
         "totalProperties": 2661,
-        "lastUpdated": "2026-12-05T23:20:23.931Z",
+        "lastUpdated": "2026-12-13T06:52:34.322Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3460,7 +3460,7 @@
       "suburb": "MACGREGOR",
       "stats": {
         "totalProperties": 2203,
-        "lastUpdated": "2026-12-05T23:20:23.937Z",
+        "lastUpdated": "2026-12-13T06:52:34.329Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3511,7 +3511,7 @@
       "suburb": "MANLY",
       "stats": {
         "totalProperties": 1898,
-        "lastUpdated": "2026-12-05T23:20:23.941Z",
+        "lastUpdated": "2026-12-13T06:52:34.333Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3553,7 +3553,7 @@
       "suburb": "MANLY WEST",
       "stats": {
         "totalProperties": 4699,
-        "lastUpdated": "2026-12-05T23:20:23.897Z",
+        "lastUpdated": "2026-12-13T06:52:34.288Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3595,7 +3595,7 @@
       "suburb": "MANSFIELD",
       "stats": {
         "totalProperties": 3403,
-        "lastUpdated": "2026-12-05T23:20:23.918Z",
+        "lastUpdated": "2026-12-13T06:52:34.309Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3646,7 +3646,7 @@
       "suburb": "MCDOWALL",
       "stats": {
         "totalProperties": 3285,
-        "lastUpdated": "2026-12-05T23:20:23.920Z",
+        "lastUpdated": "2026-12-13T06:52:34.311Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3704,7 +3704,7 @@
       "suburb": "MILTON",
       "stats": {
         "totalProperties": 2616,
-        "lastUpdated": "2026-12-05T23:20:23.932Z",
+        "lastUpdated": "2026-12-13T06:52:34.324Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3746,7 +3746,7 @@
       "suburb": "MITCHELTON",
       "stats": {
         "totalProperties": 3822,
-        "lastUpdated": "2026-12-05T23:20:23.912Z",
+        "lastUpdated": "2026-12-13T06:52:34.304Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3797,7 +3797,7 @@
       "suburb": "MOGGILL",
       "stats": {
         "totalProperties": 2025,
-        "lastUpdated": "2026-12-05T23:20:23.940Z",
+        "lastUpdated": "2026-12-13T06:52:34.331Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3839,7 +3839,7 @@
       "suburb": "MOOROOKA",
       "stats": {
         "totalProperties": 4993,
-        "lastUpdated": "2026-12-05T23:20:23.894Z",
+        "lastUpdated": "2026-12-13T06:52:34.285Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3895,7 +3895,7 @@
       "suburb": "MORNINGSIDE",
       "stats": {
         "totalProperties": 5909,
-        "lastUpdated": "2026-12-05T23:20:23.880Z",
+        "lastUpdated": "2026-12-13T06:52:34.270Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -3946,7 +3946,7 @@
       "suburb": "MOUNT GRAVATT EAST",
       "stats": {
         "totalProperties": 5135,
-        "lastUpdated": "2026-12-05T23:20:23.890Z",
+        "lastUpdated": "2026-12-13T06:52:34.281Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4002,7 +4002,7 @@
       "suburb": "MURARRIE",
       "stats": {
         "totalProperties": 2620,
-        "lastUpdated": "2026-12-05T23:20:23.932Z",
+        "lastUpdated": "2026-12-13T06:52:34.323Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4065,7 +4065,7 @@
       "suburb": "NEW FARM",
       "stats": {
         "totalProperties": 6351,
-        "lastUpdated": "2026-12-05T23:20:23.879Z",
+        "lastUpdated": "2026-12-13T06:52:34.269Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4107,7 +4107,7 @@
       "suburb": "NEWMARKET",
       "stats": {
         "totalProperties": 2141,
-        "lastUpdated": "2026-12-05T23:20:23.938Z",
+        "lastUpdated": "2026-12-13T06:52:34.330Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4170,7 +4170,7 @@
       "suburb": "NEWSTEAD",
       "stats": {
         "totalProperties": 5637,
-        "lastUpdated": "2026-12-05T23:20:23.886Z",
+        "lastUpdated": "2026-12-13T06:52:34.276Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4212,7 +4212,7 @@
       "suburb": "NORMAN PARK",
       "stats": {
         "totalProperties": 2828,
-        "lastUpdated": "2026-12-05T23:20:23.929Z",
+        "lastUpdated": "2026-12-13T06:52:34.320Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4263,7 +4263,7 @@
       "suburb": "NORTHGATE",
       "stats": {
         "totalProperties": 2522,
-        "lastUpdated": "2026-12-05T23:20:23.933Z",
+        "lastUpdated": "2026-12-13T06:52:34.324Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4314,7 +4314,7 @@
       "suburb": "NUDGEE",
       "stats": {
         "totalProperties": 1823,
-        "lastUpdated": "2026-12-05T23:20:23.942Z",
+        "lastUpdated": "2026-12-13T06:52:34.333Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4365,7 +4365,7 @@
       "suburb": "NUNDAH",
       "stats": {
         "totalProperties": 7272,
-        "lastUpdated": "2026-12-05T23:20:23.866Z",
+        "lastUpdated": "2026-12-13T06:52:34.256Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4416,7 +4416,7 @@
       "suburb": "OXLEY",
       "stats": {
         "totalProperties": 3978,
-        "lastUpdated": "2026-12-05T23:20:23.907Z",
+        "lastUpdated": "2026-12-13T06:52:34.298Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4472,7 +4472,7 @@
       "suburb": "PADDINGTON",
       "stats": {
         "totalProperties": 4236,
-        "lastUpdated": "2026-12-05T23:20:23.901Z",
+        "lastUpdated": "2026-12-13T06:52:34.292Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4523,7 +4523,7 @@
       "suburb": "PALLARA",
       "stats": {
         "totalProperties": 3264,
-        "lastUpdated": "2026-12-05T23:20:23.920Z",
+        "lastUpdated": "2026-12-13T06:52:34.312Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4565,7 +4565,7 @@
       "suburb": "PARKINSON",
       "stats": {
         "totalProperties": 3922,
-        "lastUpdated": "2026-12-05T23:20:23.908Z",
+        "lastUpdated": "2026-12-13T06:52:34.300Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4623,7 +4623,7 @@
       "suburb": "RED HILL",
       "stats": {
         "totalProperties": 2389,
-        "lastUpdated": "2026-12-05T23:20:23.934Z",
+        "lastUpdated": "2026-12-13T06:52:34.325Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4674,7 +4674,7 @@
       "suburb": "RICHLANDS",
       "stats": {
         "totalProperties": 2806,
-        "lastUpdated": "2026-12-05T23:20:23.930Z",
+        "lastUpdated": "2026-12-13T06:52:34.321Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4732,7 +4732,7 @@
       "suburb": "ROCHEDALE",
       "stats": {
         "totalProperties": 4127,
-        "lastUpdated": "2026-12-05T23:20:23.905Z",
+        "lastUpdated": "2026-12-13T06:52:34.296Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4774,7 +4774,7 @@
       "suburb": "RUNCORN",
       "stats": {
         "totalProperties": 5566,
-        "lastUpdated": "2026-12-05T23:20:23.887Z",
+        "lastUpdated": "2026-12-13T06:52:34.277Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4825,7 +4825,7 @@
       "suburb": "SALISBURY",
       "stats": {
         "totalProperties": 2959,
-        "lastUpdated": "2026-12-05T23:20:23.926Z",
+        "lastUpdated": "2026-12-13T06:52:34.317Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4881,7 +4881,7 @@
       "suburb": "SANDGATE",
       "stats": {
         "totalProperties": 1958,
-        "lastUpdated": "2026-12-05T23:20:23.940Z",
+        "lastUpdated": "2026-12-13T06:52:34.332Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4923,7 +4923,7 @@
       "suburb": "SHERWOOD",
       "stats": {
         "totalProperties": 2841,
-        "lastUpdated": "2026-12-05T23:20:23.928Z",
+        "lastUpdated": "2026-12-13T06:52:34.320Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -4965,7 +4965,7 @@
       "suburb": "SINNAMON PARK",
       "stats": {
         "totalProperties": 2267,
-        "lastUpdated": "2026-12-05T23:20:23.936Z",
+        "lastUpdated": "2026-12-13T06:52:34.328Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5007,7 +5007,7 @@
       "suburb": "SOUTH BRISBANE",
       "stats": {
         "totalProperties": 9256,
-        "lastUpdated": "2026-12-05T23:20:23.855Z",
+        "lastUpdated": "2026-12-13T06:52:34.244Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5049,7 +5049,7 @@
       "suburb": "SPRING HILL",
       "stats": {
         "totalProperties": 4188,
-        "lastUpdated": "2026-12-05T23:20:23.903Z",
+        "lastUpdated": "2026-12-13T06:52:34.294Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5091,7 +5091,7 @@
       "suburb": "ST LUCIA",
       "stats": {
         "totalProperties": 5107,
-        "lastUpdated": "2026-12-05T23:20:23.892Z",
+        "lastUpdated": "2026-12-13T06:52:34.283Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5133,7 +5133,7 @@
       "suburb": "STAFFORD",
       "stats": {
         "totalProperties": 3430,
-        "lastUpdated": "2026-12-05T23:20:23.917Z",
+        "lastUpdated": "2026-12-13T06:52:34.309Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5184,7 +5184,7 @@
       "suburb": "STAFFORD HEIGHTS",
       "stats": {
         "totalProperties": 2818,
-        "lastUpdated": "2026-12-05T23:20:23.930Z",
+        "lastUpdated": "2026-12-13T06:52:34.321Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5235,7 +5235,7 @@
       "suburb": "SUNNYBANK",
       "stats": {
         "totalProperties": 3635,
-        "lastUpdated": "2026-12-05T23:20:23.914Z",
+        "lastUpdated": "2026-12-13T06:52:34.306Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5286,7 +5286,7 @@
       "suburb": "SUNNYBANK HILLS",
       "stats": {
         "totalProperties": 6433,
-        "lastUpdated": "2026-12-05T23:20:23.875Z",
+        "lastUpdated": "2026-12-13T06:52:34.265Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5344,7 +5344,7 @@
       "suburb": "TAIGUM",
       "stats": {
         "totalProperties": 3190,
-        "lastUpdated": "2026-12-05T23:20:23.922Z",
+        "lastUpdated": "2026-12-13T06:52:34.314Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5395,7 +5395,7 @@
       "suburb": "TARINGA",
       "stats": {
         "totalProperties": 4562,
-        "lastUpdated": "2026-12-05T23:20:23.899Z",
+        "lastUpdated": "2026-12-13T06:52:34.290Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5451,7 +5451,7 @@
       "suburb": "TARRAGINDI",
       "stats": {
         "totalProperties": 4207,
-        "lastUpdated": "2026-12-05T23:20:23.903Z",
+        "lastUpdated": "2026-12-13T06:52:34.294Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5507,7 +5507,7 @@
       "suburb": "TENERIFFE",
       "stats": {
         "totalProperties": 3095,
-        "lastUpdated": "2026-12-05T23:20:23.924Z",
+        "lastUpdated": "2026-12-13T06:52:34.316Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5549,7 +5549,7 @@
       "suburb": "THE GAP",
       "stats": {
         "totalProperties": 6707,
-        "lastUpdated": "2026-12-05T23:20:23.870Z",
+        "lastUpdated": "2026-12-13T06:52:34.260Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5605,7 +5605,7 @@
       "suburb": "TINGALPA",
       "stats": {
         "totalProperties": 3843,
-        "lastUpdated": "2026-12-05T23:20:23.911Z",
+        "lastUpdated": "2026-12-13T06:52:34.303Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5663,7 +5663,7 @@
       "suburb": "TOOWONG",
       "stats": {
         "totalProperties": 6913,
-        "lastUpdated": "2026-12-05T23:20:23.867Z",
+        "lastUpdated": "2026-12-13T06:52:34.257Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5719,7 +5719,7 @@
       "suburb": "UPPER KEDRON",
       "stats": {
         "totalProperties": 2264,
-        "lastUpdated": "2026-12-05T23:20:23.937Z",
+        "lastUpdated": "2026-12-13T06:52:34.328Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5770,7 +5770,7 @@
       "suburb": "UPPER MOUNT GRAVATT",
       "stats": {
         "totalProperties": 4809,
-        "lastUpdated": "2026-12-05T23:20:23.897Z",
+        "lastUpdated": "2026-12-13T06:52:34.288Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5812,7 +5812,7 @@
       "suburb": "WAKERLEY",
       "stats": {
         "totalProperties": 3114,
-        "lastUpdated": "2026-12-05T23:20:23.924Z",
+        "lastUpdated": "2026-12-13T06:52:34.315Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5863,7 +5863,7 @@
       "suburb": "WAVELL HEIGHTS",
       "stats": {
         "totalProperties": 4138,
-        "lastUpdated": "2026-12-05T23:20:23.904Z",
+        "lastUpdated": "2026-12-13T06:52:34.295Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5921,7 +5921,7 @@
       "suburb": "WEST END",
       "stats": {
         "totalProperties": 8576,
-        "lastUpdated": "2026-12-05T23:20:23.863Z",
+        "lastUpdated": "2026-12-13T06:52:34.253Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -5963,7 +5963,7 @@
       "suburb": "WINDSOR",
       "stats": {
         "totalProperties": 3708,
-        "lastUpdated": "2026-12-05T23:20:23.913Z",
+        "lastUpdated": "2026-12-13T06:52:34.305Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6026,7 +6026,7 @@
       "suburb": "WISHART",
       "stats": {
         "totalProperties": 3824,
-        "lastUpdated": "2026-12-05T23:20:23.912Z",
+        "lastUpdated": "2026-12-13T06:52:34.303Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6068,7 +6068,7 @@
       "suburb": "WOOLLOONGABBA",
       "stats": {
         "totalProperties": 4658,
-        "lastUpdated": "2026-12-05T23:20:23.898Z",
+        "lastUpdated": "2026-12-13T06:52:34.289Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6126,7 +6126,7 @@
       "suburb": "WOOLOOWIN",
       "stats": {
         "totalProperties": 1810,
-        "lastUpdated": "2026-12-05T23:20:23.942Z",
+        "lastUpdated": "2026-12-13T06:52:34.334Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6184,7 +6184,7 @@
       "suburb": "WYNNUM",
       "stats": {
         "totalProperties": 6511,
-        "lastUpdated": "2026-12-05T23:20:23.874Z",
+        "lastUpdated": "2026-12-13T06:52:34.264Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6235,7 +6235,7 @@
       "suburb": "WYNNUM WEST",
       "stats": {
         "totalProperties": 5126,
-        "lastUpdated": "2026-12-05T23:20:23.891Z",
+        "lastUpdated": "2026-12-13T06:52:34.282Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6286,7 +6286,7 @@
       "suburb": "YERONGA",
       "stats": {
         "totalProperties": 3216,
-        "lastUpdated": "2026-12-05T23:20:23.922Z",
+        "lastUpdated": "2026-12-13T06:52:34.313Z",
         "dataCompleteness": 100
       },
       "collection": {
@@ -6328,7 +6328,7 @@
       "suburb": "ZILLMERE",
       "stats": {
         "totalProperties": 4057,
-        "lastUpdated": "2026-12-05T23:20:23.906Z",
+        "lastUpdated": "2026-12-13T06:52:34.297Z",
         "dataCompleteness": 100
       },
       "collection": {
