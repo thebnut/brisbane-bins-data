@@ -1,9 +1,9 @@
 {
-  "generated": "2026-12-13T06:52:34.351Z",
+  "generated": "2026-12-19T20:13:03.794Z",
   "summary": {
     "totalSuburbs": 125,
-    "totalProperties": 491449,
-    "averagePropertiesPerSuburb": 3932,
+    "totalProperties": 491758,
+    "averagePropertiesPerSuburb": 3934,
     "dataQuality": {
       "high": 39,
       "medium": 45,
@@ -17,19 +17,19 @@
   },
   "collectionDays": {
     "WEDNESDAY": 30,
-    "THURSDAY": 25,
+    "MONDAY": 19,
+    "THURSDAY": 24,
     "TUESDAY": 29,
-    "FRIDAY": 23,
-    "MONDAY": 18
+    "FRIDAY": 23
   },
   "zones": {
-    "ZONE 2": 231584,
-    "ZONE 1": 259865
+    "ZONE 2": 231629,
+    "ZONE 1": 260129
   },
   "warnings": [
     "ACACIA RIDGE: Multiple collection days detected (77.6% on WEDNESDAY), Mixed zones with low uniformity (2 zones, 77.6% in primary)",
     "ALBION: Multiple collection days detected (84% on WEDNESDAY), Mixed zones with low uniformity (2 zones, 64.1% in primary)",
-    "ALDERLEY: Multiple collection days detected (50.3% on THURSDAY), Mixed zones with low uniformity (2 zones, 50.3% in primary)",
+    "ALDERLEY: Multiple collection days detected (50.5% on MONDAY), Mixed zones with low uniformity (2 zones, 50.5% in primary)",
     "ALGESTER: Multiple zones detected (2 zones)",
     "ANNERLEY: Multiple collection days detected (56.3% on THURSDAY), Mixed zones with low uniformity (2 zones, 71.1% in primary)",
     "ASCOT: Multiple zones detected (2 zones)",

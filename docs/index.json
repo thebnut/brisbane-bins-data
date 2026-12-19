@@ -1,37 +1,37 @@
 {
   "metadata": {
     "version": "2.0",
-    "generated": "2026-12-13T06:52:34.341Z",
+    "generated": "2026-12-19T20:13:03.789Z",
     "dataSource": "Brisbane City Council Open Data",
-    "processingTime": 2687.606351521,
+    "processingTime": 2922.372114182,
     "suburbCount": 125,
-    "totalProperties": 491449
+    "totalProperties": 491758
   },
-  "current": "suburbs-2026-12-13.json",
+  "current": "suburbs-2026-12-19.json",
   "available": [
     "suburbs-latest.json",
     "suburb-lookup.json",
     "statistics.json",
+    "suburbs-2026-12-19.json",
     "suburbs-2026-12-13.json",
     "suburbs-2026-12-05.json",
     "suburbs-2026-11-28.json",
     "suburbs-2026-11-21.json",
     "suburbs-2026-11-14.json",
-    "suburbs-2026-11-07.json",
-    "suburbs-2026-10-31.json"
+    "suburbs-2026-11-07.json"
   ],
   "endpoints": {
     "latest": "suburbs-latest.json",
     "lookup": "suburb-lookup.json",
     "statistics": "statistics.json",
     "versioned": [
+      "suburbs-2026-12-19.json",
       "suburbs-2026-12-13.json",
       "suburbs-2026-12-05.json",
       "suburbs-2026-11-28.json",
       "suburbs-2026-11-21.json",
       "suburbs-2026-11-14.json",
-      "suburbs-2026-11-07.json",
-      "suburbs-2026-10-31.json"
+      "suburbs-2026-11-07.json"
     ]
   }
 }

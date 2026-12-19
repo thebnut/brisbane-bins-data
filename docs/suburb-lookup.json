@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T06:52:34.349Z",
+  "generated": "2026-12-19T20:13:03.793Z",
   "suburbs": {
     "ACACIA RIDGE": {
       "day": "WEDNESDAY",
@@ -18,10 +18,10 @@
       "pattern": "MIXED"
     },
     "ALDERLEY": {
-      "day": "THURSDAY",
-      "dayUniformity": 50.3,
-      "zone": "ZONE 2",
-      "zoneUniformity": 50.3,
+      "day": "MONDAY",
+      "dayUniformity": 50.5,
+      "zone": "ZONE 1",
+      "zoneUniformity": 50.5,
       "confidence": 0.25,
       "pattern": "MIXED"
     },
@@ -347,7 +347,7 @@
     },
     "FOREST LAKE": {
       "day": "THURSDAY",
-      "dayUniformity": 92.1,
+      "dayUniformity": 92.2,
       "zone": "ZONE 1",
       "zoneUniformity": 100,
       "confidence": 0.5,
@@ -509,7 +509,7 @@
       "day": "MONDAY",
       "dayUniformity": 100,
       "zone": "ZONE 1",
-      "zoneUniformity": 64.1,
+      "zoneUniformity": 64.2,
       "confidence": 0.48,
       "pattern": "MIXED"
     },
